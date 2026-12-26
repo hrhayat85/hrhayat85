@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SMB CLOUD DEMO — Personal Network Storage</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="login" class="login-wrap hidden">
+  <div class="login-card">
+    <div class="logo">☁️</div>
+    <h1>SMB CLOUD</h1>
+    <p>Personal Network Storage</p><div style="background:#f59e0b;color:#111;font-weight:700;border-radius:8px;padding:6px;margin-bottom:12px">DEMO — sample data only</div><p style="font-size:13px">Any password works in demo</p>
+    <input id="login-pw" type="password" placeholder="Admin password" autocomplete="current-password">
+    <button id="login-btn" class="btn primary big">Login</button>
+    <div id="login-err" class="err"></div>
+  </div>
+</div>
+
+<div id="app" class="hidden">
+  <aside id="sidebar">
+    <div class="brand"><span class="logo">☁️</span><div><b>SMB CLOUD <span style="background:#f59e0b;color:#111;border-radius:6px;padding:1px 7px;font-size:11px">DEMO</span></b><small>Personal Network Storage</small></div></div>
+    <nav id="nav">
+      <a data-page="dashboard">🏠 Dashboard</a>
+      <a data-page="files">🗂️ All Files</a>
+      <a data-page="photos">🖼️ Photos</a>
+      <a data-page="videos">🎬 Videos</a>
+      <a data-page="music">🎵 Music</a>
+      <a data-page="documents">📄 Documents</a>
+      <a data-page="recent">🕐 Recent Files</a>
+      <a data-page="favorites">⭐ Favorites</a>
+      <a data-page="shared">📁 Shared Folders</a>
+      <a data-page="storage">💾 Storage Information</a>
+      <a data-page="settings">⚙️ Settings</a>
+      <a data-page="admin">🛡️ Admin Panel</a>
+    </nav>
+    <div class="side-foot">
+      <button id="theme-btn" class="btn">🌙 / ☀️ Theme</button>
+      <button id="logout-btn" class="btn">Logout</button>
+    </div>
+  </aside>
+  <main>
+    <header>
+      <button id="menu-btn" class="btn">☰</button>
+      <div class="searchbox">
+        <input id="global-search" placeholder="Search photos, videos, music, documents, folders...">
+        <select id="search-type">
+          <option value="">All types</option><option value="photo">Photos</option>
+          <option value="video">Videos</option><option value="music">Music</option>
+          <option value="document">Documents</option>
+        </select>
+        <button id="search-btn" class="btn primary">Search</button>
+      </div>
+      <span id="mode-badge" class="badge"></span>
+    </header>
+    <div id="warn" class="warn hidden"></div>
+    <section id="content"></section>
+  </main>
+</div>
+
+<div id="viewer" class="viewer hidden">
+  <div class="viewer-bar">
+    <span id="viewer-title"></span>
+    <div>
+      <button id="v-zoom-out" class="btn">−</button>
+      <button id="v-zoom-in" class="btn">+</button>
+      <button id="v-slideshow" class="btn">▶ Slideshow</button>
+      <button id="v-download" class="btn">⬇ Download</button>
+      <button id="v-close" class="btn">✕</button>
+    </div>
+  </div>
+  <button id="v-prev" class="vnav">‹</button>
+  <div id="viewer-body"></div>
+  <button id="v-next" class="vnav">›</button>
+</div>
+
+<div id="toast" class="toast hidden"></div>
+<script src="script.js"></script>
+</body>
+</html>
